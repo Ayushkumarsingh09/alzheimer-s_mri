@@ -1,0 +1,4 @@
+# Replace pub-XXXXXXXXXXXXXXXX with your Google AdSense Publisher ID after approval.
+# Required for AdSense verification at https://prompthatke.com/ads.txt
+# Example: google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
